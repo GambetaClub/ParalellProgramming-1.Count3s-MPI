@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/icon.svg" width="96" height="96" alt="ParalellProgramming-1.Count3s-MPI icon"></p>
+
 <div align="center">
 
 # Count 3s with MPI
